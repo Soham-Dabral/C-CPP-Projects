@@ -9,6 +9,8 @@ int main()
     int number = (rand() % 100) + 1;
 
     int tries = 0;
+
+    std::cout << "*********GUESS THE NUMBER*********" << std::endl;
     do {
         std::cout << "Make a guess (1-100): ";
         std::cin >> guess;
@@ -21,6 +23,7 @@ int main()
 
     std::cout << "yay, you did it!!!" << std::endl;
     std::cout << "Number of tries: " << tries << std::endl;
+    std::cout << "**********************************" << std::endl;
 
     return 0;
 }
